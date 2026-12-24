@@ -2,7 +2,10 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="theme-color" content="#FFFCF9" />
   <title>时迹 SHIJI · 双保真高颜值线框可交互原型 & Figma 导入画板</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
@@ -1782,12 +1785,145 @@
         rgba(92, 252, 208, 0) 85%);
       will-change: transform, opacity, filter;
     }
+  
+    /* === Mobile Adaptation & Pure App Mode / Studio Mode === */
+    html, body {
+      -webkit-tap-highlight-color: transparent;
+      overscroll-behavior-y: none;
+    }
+
+    body[data-view-mode="app"] {
+      background: radial-gradient(circle at 50% 0%, #FFF7EE 0%, #F2E8DE 100%);
+      min-height: 100dvh;
+      overflow: hidden;
+    }
+    body[data-view-mode="app"] #studio-header,
+    body[data-view-mode="app"] #studio-inspector,
+    body[data-view-mode="app"] #workspace-figma {
+      display: none !important;
+    }
+    body[data-view-mode="app"] #workspace-interactive {
+      display: flex !important;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      margin: 0 auto;
+      max-width: none;
+      width: 100%;
+      height: 100dvh;
+      min-height: 100dvh;
+      gap: 0;
+    }
+    body[data-view-mode="app"] .phone-shell {
+      transform-origin: center center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    /* Floating Mode Switcher (visible in Pure App Mode) */
+    #view-mode-fab {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 60;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 14px;
+      border-radius: 9999px;
+      background: rgba(74, 53, 40, 0.86);
+      color: #FFFCF9;
+      border: 1px solid rgba(255, 241, 227, 0.35);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      box-shadow: 0 8px 24px rgba(74, 53, 40, 0.22);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 0.2s ease, transform 0.18s ease, background-color 0.2s ease;
+    }
+    #view-mode-fab:hover {
+      background: #4A3528;
+      transform: translateY(-1px);
+    }
+    #view-mode-fab:active {
+      transform: scale(0.96);
+    }
+    body[data-view-mode="studio"] #view-mode-fab {
+      display: none !important;
+    }
+
+    /* True Full-Screen Native App Adaptation on Mobile Devices */
+    @media (max-width: 520px) {
+      html:has(body[data-view-mode="app"]),
+      body[data-view-mode="app"] {
+        height: 100dvh;
+        min-height: 100dvh;
+        width: 100vw;
+        overflow: hidden;
+        background: #FFFCF9;
+      }
+      body[data-view-mode="app"] #workspace-interactive {
+        padding: 0 !important;
+        margin: 0 !important;
+        width: 100vw !important;
+        max-width: 100vw !important;
+        height: 100dvh !important;
+        min-height: 100dvh !important;
+        align-items: stretch;
+        justify-content: stretch;
+      }
+      body[data-view-mode="app"] .phone-shell {
+        width: 100vw !important;
+        max-width: 100vw !important;
+        height: 100dvh !important;
+        max-height: 100dvh !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        border: none !important;
+        transform: none !important;
+        padding-top: env(safe-area-inset-top, 0px);
+      }
+      body[data-view-mode="app"] .phone-shell:has(.shiji-splash-immersive) {
+        background: #FD8627 !important;
+      }
+      body[data-view-mode="app"] #phone-status-bar {
+        display: none !important;
+      }
+      body[data-view-mode="app"] #app-tabbar {
+        padding-bottom: max(14px, env(safe-area-inset-bottom, 0px)) !important;
+      }
+      body[data-view-mode="app"] #view-mode-fab {
+        right: 10px;
+        bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+        padding: 6px 10px;
+        font-size: 11px;
+        opacity: 0.56;
+        box-shadow: 0 4px 14px rgba(74, 53, 40, 0.18);
+      }
+      body[data-view-mode="app"] #view-mode-fab:active,
+      body[data-view-mode="app"] #view-mode-fab:hover {
+        opacity: 1;
+      }
+
+      /* Studio Mode on Mobile: keep controls usable without horizontal overflow */
+      body[data-view-mode="studio"] #workspace-interactive {
+        padding: 12px !important;
+        gap: 16px !important;
+      }
+      body[data-view-mode="studio"] .phone-shell {
+        width: 100% !important;
+        max-width: 390px !important;
+        height: min(844px, 78dvh) !important;
+        border-radius: 28px !important;
+      }
+    }
+
   </style>
 </head>
-<body class="flex flex-col min-h-screen">
+<body class="flex flex-col min-h-screen" data-view-mode="app">
 
   <!-- Studio Header Toolbar -->
-  <header class="sticky top-0 z-40 bg-white border-b border-wfLine px-4 py-2.5">
+  <header id="studio-header" class="sticky top-0 z-40 bg-white border-b border-wfLine px-4 py-2.5">
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-2.5">
         <div id="toolbar-brand-icon" class="w-8 h-8 rounded-lg border-2 border-wfInk bg-wfBg text-wfInk flex items-center justify-center font-mono font-bold text-xs overflow-hidden">WF</div>
@@ -1799,6 +1935,10 @@
 
       <!-- Fidelity Switcher (High-Fi vs Low-Fi) + Mode Switcher -->
       <div class="flex flex-wrap items-center gap-2">
+        <button id="btn-enter-app-mode" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#4A3528] text-white text-xs font-semibold hover:opacity-90 transition">
+          <i data-lucide="smartphone" class="w-3.5 h-3.5"></i>
+          <span>纯净 App 模式</span>
+        </button>
         <div class="flex items-center bg-wfBg p-1 rounded-lg border border-wfLine">
           <button id="btn-fidelity-high" type="button" class="px-3 py-1.5 rounded-md text-xs font-semibold transition bg-[#FD8627] text-white">
             高保真视觉
@@ -1915,7 +2055,7 @@
     <!-- Phone Mockup -->
     <div class="phone-shell" id="phone-shell">
       <!-- Status Bar -->
-      <div class="px-7 pt-3 pb-1.5 flex items-center justify-between text-[12px] font-mono font-semibold text-wfInk shrink-0 bg-wfCanvas border-b border-wfLine/50 z-20">
+      <div id="phone-status-bar" class="px-7 pt-3 pb-1.5 flex items-center justify-between text-[12px] font-mono font-semibold text-wfInk shrink-0 bg-wfCanvas border-b border-wfLine/50 z-20">
         <span>09:41</span>
         <div class="w-24 h-4 bg-wfInk rounded-full"></div>
         <div class="flex items-center gap-1.5">
@@ -1959,7 +2099,7 @@
     </div>
 
     <!-- Side Inspector & Figma Import Guide -->
-    <aside class="w-full max-w-sm lg:w-80 space-y-4 lg:pt-2">
+    <aside id="studio-inspector" class="w-full max-w-sm lg:w-80 space-y-4 lg:pt-2">
       <div class="bg-white rounded-xl border border-wfLine p-4">
         <div class="flex items-center justify-between mb-2">
           <span class="text-[11px] font-mono font-semibold text-wfMuted uppercase">CURRENT SCREEN</span>
@@ -2064,6 +2204,12 @@
 
   <!-- Hidden File Input for Check-in Photo -->
   <input id="checkin-file-input" type="file" accept="image/*" class="hidden" />
+
+  <!-- Floating Toggle to Switch Between Pure App Mode and Studio Debug Mode -->
+  <button id="view-mode-fab" type="button" aria-label="切换至调试菜单模式" title="打开调试菜单与页面跳转面板">
+    <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5"></i>
+    <span>调试菜单</span>
+  </button>
 
   <script>
         // === SHIJI BUNDLED LUCIDE FLAT ICON ENGINE START ===
@@ -16490,7 +16636,50 @@ tailwind.config = {
       showToast('已重置演示数据');
     });
 
+    function updatePhoneResponsiveScale() {
+      const phoneEl = document.getElementById('phone-shell');
+      if (!phoneEl) return;
+      const isAppMode = document.body.dataset.viewMode === 'app';
+      if (!isAppMode || window.innerWidth <= 520) {
+        phoneEl.style.transform = '';
+        return;
+      }
+      const availH = Math.max(360, window.innerHeight - 32);
+      const availW = Math.max(320, window.innerWidth - 32);
+      const scale = Math.min(1, availH / 844, availW / 390);
+      phoneEl.style.transform = scale < 0.995 ? `scale(${scale.toFixed(4)})` : '';
+    }
+
+    function setViewMode(viewMode, opts = {}) {
+      const target = viewMode === 'studio' ? 'studio' : 'app';
+      document.body.dataset.viewMode = target;
+      if (target === 'app' && state.mode !== 'interactive') {
+        setStudioMode('interactive');
+      }
+      updatePhoneResponsiveScale();
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+      if (!opts.silent) {
+        showToast(target === 'app' ? '已切换为纯净 App 体验模式' : '已开启调试与演示控制台');
+      }
+    }
+
+    const fabToggle = document.getElementById('view-mode-fab');
+    if (fabToggle) {
+      fabToggle.addEventListener('click', () => setViewMode('studio'));
+    }
+    const btnEnterApp = document.getElementById('btn-enter-app-mode');
+    if (btnEnterApp) {
+      btnEnterApp.addEventListener('click', () => setViewMode('app'));
+    }
+    window.addEventListener('resize', updatePhoneResponsiveScale);
+
+    // Default to pure App experience; allow ?debug=1 or ?studio=1 to open directly in Studio mode
+    const urlParams = new URLSearchParams(window.location.search);
+    const initialViewMode = (urlParams.get('debug') === '1' || urlParams.get('studio') === '1') ? 'studio' : 'app';
     renderApp();
+    setViewMode(initialViewMode, { silent: true });
   </script>
 </body>
 </html>
