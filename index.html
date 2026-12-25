@@ -2733,7 +2733,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       <div id="phone-modal-root" class="hidden absolute inset-0 z-40 bg-wfInk/50 flex items-center justify-center p-5"></div>
 
       <!-- Toast Layer inside Phone -->
-      <div id="phone-toast" class="pointer-events-none transition-opacity duration-200 absolute bottom-24 left-1/2 -translate-x-1/2 z-50 bg-wfInk text-white text-xs px-4 py-2 rounded-full whitespace-nowrap opacity-0" style="opacity: 0;"></div>
+      <div id="phone-toast" class="pointer-events-none opacity-0 transition-opacity duration-200 absolute bottom-24 left-1/2 -translate-x-1/2 z-50 bg-wfInk text-white text-xs px-4 py-2 rounded-full whitespace-nowrap" style="opacity: 0;"></div>
     </div>
 
     <!-- Side Inspector & Figma Import Guide -->
@@ -2786,31 +2786,31 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       'splash': { title: '01 首次闪屏页 · 未登录引导', level: '启动入口', desc: '首次打开或未登录时的品牌启动页，引导用户进入登录/注册，也可直接预览已登录态的常态开屏页。' },
       'auth': { title: '02 登录 / 注册', level: '账号流程', desc: '支持「登录 / 注册」标签切换、手机号与验证码输入、用户协议勾选；首次登录将自动跳转至 5 页功能教学，后续登录直达首页。' },
       'onboarding-guide': { title: '39 功能教学 · 5页新手引导', level: '新手教学', desc: '用户首次登录成功后自动跳转的 5 页轻活力功能教学（一键打卡、地图探索、动态互动、徽章活动与第 5 页欢迎使用页），支持点击翻页、圆点直达、左右滑动与跳过。' },
-      'launch-splash': { title: '29 常态开屏页 · 已登录启动', level: '常态开屏', desc: '已登录用户日常打开 App 时展示的常态开屏页：顶部带 3 秒跳过倒计时，中间为每日主视觉占位与当日日期，底部为品牌栏，倒计时结束自动进入首页无需重复登录。' },
+      'launch-splash': { title: '29 常态开屏页 · 已登录启动', level: '常态开屏', desc: '已登录用户日常打开 App 时展示的常态开屏页：顶部带 3 秒跳过倒计时，中间为品牌主视觉与当日日期，底部为品牌栏，倒计时结束自动进入首页无需重复登录。' },
       'home': { title: '03 首页 · 记录入口', level: '一级 Tab', desc: '顶部实时显示公历大字与农历小字日期及右上角日历图标，居中放大「按一下打卡」主按钮，底部合并展示本周目标与记录入口（跳转至按日期归类的记录相册页）。' },
       'records-gallery': { title: '41 记录 · 打卡相册', level: '二级页面', desc: '首页「记录」进入的按日期归类打卡记录页：参考相册网格布局展示今天/昨天/历史日期的全部打卡内容，支持点击任意卡片二次编辑或删除、切换3/4列视图、搜索及右下角回到顶部。' },
       'calendar': { title: '40 日历 · 公农历日程管理', level: '二级页面', desc: '首页右上角进入的公历+农历双显日历：按 0/1/3/5/10 五级日程密度逐级加深日期气泡色（单日上限 10 项），支持点选日期备注日程、设置推送提醒，当日日程实时同步至今日日程。' },
-      'checkin-edit': { title: '04 打卡编辑', level: '二级页面', desc: '照片占位上传区、自动时间 12:30 / 地点 解放碑 · 独立书店、时段切换、心情输入框与保存打卡。' },
+      'checkin-edit': { title: '04 打卡编辑', level: '二级页面', desc: '照片上传区、自动时间 12:30 / 地点 解放碑 · 独立书店、时段切换、心情输入框与保存打卡。' },
       'schedule': { title: '05 今日日程', level: '二级页面', desc: '本周目标卡片与 3 项轻提醒日程节点；点击「12:30 书店」完成并弹出节点完成，解锁下一节点。' },
       'timeline': { title: '06 时间线', level: '二级页面', desc: '顶部汇总累计记录/打卡天数/点位/徽章数据，含时段分布、分类偏好条形图及「周 / 月」趋势柱状图，并支持一键进入月度报告。' },
       'map': { title: '07 探索地图', level: '一级 Tab', desc: '全屏标准平面街道地图布局：顶部悬浮分类与筛选，右侧分组缩放/图层/定位与路线控件，底部白卡含搜索栏（跳转地图搜索）与周边顺路推荐。' },
       'map-search': { title: '08 地图搜索', level: '二级页面', desc: '参考导航搜索页：含深度搜索开关、分类快捷入口、常去地点、可清空的历史记录（带搜周边/路线）与猜你想搜。' },
-      'nearby-list': { title: '09 周边顺路', level: '二级页面', desc: '按距离排序展示顺路点位卡片（含图片占位框、距离、步行时间、分类与箭头）。' },
-      'spot-detail': { title: '10 点位详情', level: '三级页面', desc: '头部图片占位框、点位信息卡、进入打卡范围提示、「已到店」与「立即到店打卡」按钮。' },
+      'nearby-list': { title: '09 周边顺路', level: '二级页面', desc: '按距离排序展示顺路点位卡片（含实景缩略图、距离、步行时间、分类与箭头）。' },
+      'spot-detail': { title: '10 点位详情', level: '三级页面', desc: '头部实景大图、点位信息卡、进入打卡范围提示、「已到店」与「立即到店打卡」按钮。' },
       'community': { title: '11 动态 · 双列瀑布流', level: '一级 Tab', desc: '双列错落瀑布流结构：顶部边栏左上角为搜索按钮、右上角为「+」发布按钮（与搜索同款深色镂空圆钮），右下角保留「↑ 顶部」悬浮按钮，支持下拉刷新。' },
-      'comm-search': { title: '12 动态搜索', level: '二级页面', desc: '参考小红书搜索页：顶部搜索框（带识图占位）、可清空的胶囊历史记录、双列「猜你想搜」热词及底部语音搜索占位。' },
-      'post-detail': { title: '13 动态详情', level: '二级页面', desc: '点击任意动态卡片进入：低保真多图轮播占位、正文骨架、可互动评论区（发表/回复/点赞评论）及优化排布的底部评论/点赞/收藏栏。' },
-      'post-compose': { title: '31 发布动态', level: '二级页面', desc: '动态发布编辑页：支持添加低保真图片占位、输入标题与正文、选择话题标签与可见范围、存入草稿箱或直接发布至动态瀑布流。' },
+      'comm-search': { title: '12 动态搜索', level: '二级页面', desc: '参考小红书搜索页：顶部搜索框（带识图入口）、可清空的胶囊历史记录、双列「猜你想搜」热词及底部语音搜索。' },
+      'post-detail': { title: '13 动态详情', level: '二级页面', desc: '点击任意动态卡片进入：多图轮播、图文正文、可互动评论区（发表/回复/点赞评论）及优化排布的底部评论/点赞/收藏栏。' },
+      'post-compose': { title: '31 发布动态', level: '二级页面', desc: '动态发布编辑页：支持添加多张实拍图片、输入标题与正文、选择话题标签与可见范围、存入草稿箱或直接发布至动态瀑布流。' },
       'collect': { title: '14 收集册 · 勋章墙', level: '一级 Tab', desc: '参考勋章墙深色双列大六边形布局：顶部展示用户勋章数与大六边形视觉，支持按历程奖章/成长足迹/城市探索/节气限定/同好互动分类筛选。' },
       'badge-detail': { title: '15 徽章详情', level: '二级页面', desc: '参考深色大徽章展示页：居中超大六边形线框徽章、标题与分类标签、获得时间与条件、I/II/III 三阶切换条、I/II/III 青铜·白银·黄金三阶切换与分享炫耀按钮。' },
       'profile': { title: '16 我的', level: '一级 Tab', desc: '参考个人主页双段式布局：顶部深色背景含侧边栏、编辑主页/扫码/分享跳转与快捷入口卡，下方白色圆角区含记录/收藏/赞过双列流（已移除搜索按钮）。' },
-      'profile-edit': { title: '17 编辑主页', level: '二级页面', desc: '低保真个人资料编辑页：含封面图与头像占位、昵称/简介/标签表单编辑，保存后实时同步回「我的」主页。' },
-      'qr-scan': { title: '18 二维码扫描', level: '二级页面', desc: '暗色低保真扫码取景框页：含四角定位框、扫描线、手电筒开关、相册选码、扫码打卡模拟与底部模式切换。' },
+      'profile-edit': { title: '17 编辑主页', level: '二级页面', desc: '个人资料编辑页：含封面图与头像更换、昵称/简介/标签表单编辑，保存后实时同步回「我的」主页。' },
+      'qr-scan': { title: '18 二维码扫描', level: '二级页面', desc: '暗色扫码取景框页：含四角定位框、扫描线、手电筒开关、相册选码、扫码打卡与底部模式切换。' },
       'profile-share': { title: '19 分享主页', level: '二级页面', desc: '个人主页分享名片页：含黑白线框二维码卡片、白底/深色卡片风格切换、复制链接与常用分享渠道入口。' },
       'monthly-report': { title: '20 11月报告', level: '二级页面', desc: '保留本月记录环形进度 69%、去过哪 5 节点与还缺什么 15 格进度块，新增「生成可视化历程报告」入口与「生成长图」预览。' },
-      'report-visual': { title: '30 可视化历程报告', level: '三级页面', desc: '参考历程报告结构的低保真多页可视化分析：含封面开启页、里程碑节点、时段分布分析、最晚/最早打卡时刻、高频点位与月度总结（共 7 屏可翻页）。' },
+      'report-visual': { title: '30 可视化历程报告', level: '三级页面', desc: '参考历程报告结构的多页可视化分析：含封面开启页、里程碑节点、时段分布分析、最晚/最早打卡时刻、高频点位与月度总结（共 7 屏可翻页）。' },
       'settings': { title: '21 设置', level: '二级页面', desc: '包含轻提醒通知、不惩罚模式、自动定位与时间开关、缓存清理及退出登录跳转。' },
-      'add-friends': { title: '22 添加好友', level: '二级页面', desc: '侧边栏入口：支持搜索时迹号/昵称、扫码加好友、查看个人名片码及关注推荐同好占位列表。' },
+      'add-friends': { title: '22 添加好友', level: '二级页面', desc: '侧边栏入口：支持搜索时迹号/昵称、扫码加好友、查看个人名片码及关注推荐同好列表。' },
       'my-drafts': { title: '23 我的草稿', level: '二级页面', desc: '侧边栏入口：本地未发布草稿箱，支持继续编辑跳转打卡编辑页、单条删除或一键清空。' },
       'browse-history': { title: '24 浏览记录', level: '二级页面', desc: '侧边栏入口：按动态与点位分类展示近期浏览痕迹，支持点击回访详情或一键清空。' },
       'my-downloads': { title: '25 我的下载', level: '二级页面', desc: '侧边栏入口：管理已导出的长图、数据备份与离线清单文件，支持查看与删除。' },
@@ -2825,7 +2825,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       'badge-rank': { title: '33 徽章排行榜', level: '二级页面', desc: '收集册右上角进入的徽章收集排行榜：支持切换好友榜与总榜，总榜支持市榜、省榜与整个软件前十（全站前十）三级排行。' },
       'badge-events': { title: '34 限时活动', level: '二级页面', desc: '收集册右上角与排行榜同级的限时奖章活动页：含搜索栏、右上角订单入口、4大快捷入口、免费/付费筛选条及双列限时奖章活动卡片。' },
       'event-orders': { title: '35 活动订单', level: '三级页面', desc: '限时活动右上角「订单」入口进入的付费奖章订单页：右上角可进入收货地址填写，点击每笔订单可查看详细购买信息。' },
-      'event-detail': { title: '36 活动详情', level: '三级页面', desc: '参考深色奖章详情页结构：顶部奖章展示占位、参与方式双卡、Step1→Step3 流程条、活动标题与时间轴、想参与收藏及马上报名底栏。' },
+      'event-detail': { title: '36 活动详情', level: '三级页面', desc: '参考深色奖章详情页结构：顶部奖章展示、参与方式双卡、Step1→Step3 流程条、活动标题与时间轴、想参与收藏及马上报名底栏。' },
       'order-detail': { title: '37 订单详情', level: '四级页面', desc: '单笔付费奖章订单的详细购买信息页：展示订单状态、收货人地址、奖章规格、费用明细（商品/运费/实付）与下单时间。' },
       'order-address': { title: '38 收货地址', level: '四级页面', desc: '活动订单右上角「地址」入口进入的收货地址填写页：支持编辑收货人、手机号、地区、详细地址与地址标签并同步至订单。' }
     };
@@ -5706,7 +5706,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           { name: '防空洞展厅', sub: '临江门崖壁', type: 'search' },
           { name: '巷口小面', sub: '较场口老巷', type: 'pin' }
         ],
-        commSearchHistory: ['历史词占位 01', '历史词占位 02', '用户 A', '3:4'],
+        commSearchHistory: ['独立书店', '山城夜景', '胶片咖啡', '落日散步'],
         mapLayer: 'street',
         mapFilter: { maxDistance: 0, sortBy: 'route', onlyUnchecked: false },
         selectedSpotId: 'bookstore',
@@ -5921,7 +5921,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           name: '时迹用户',
           phone: '13800138000',
           region: '重庆市 渝中区',
-          detail: '解放碑街道示例门牌 18 号',
+          detail: '解放碑街道民权路 18 号',
           tag: '学校',
           isDefault: true
         },
@@ -5929,14 +5929,14 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           name: '时迹用户',
           phone: '13800138000',
           region: '重庆市 渝中区',
-          detail: '解放碑街道示例门牌 18 号',
+          detail: '解放碑街道民权路 18 号',
           tag: '学校',
           isDefault: true
         },
         eventOrders: [
-          { id: 'ORD-20261214-01', eventId: 'ev1', title: '冬至山城夜行 | 限时节气实体奖章', spec: '实体金属奖章 · 标准礼盒装', price: '¥39.00', status: '待付款', time: '2026-12-14 08:20', address: '重庆 · 默认收货地址占位' },
-          { id: 'ORD-20261211-02', eventId: 'ev5', title: '旧街巷寻迹特辑 | 典藏双面徽章', spec: '双面珐琅奖章 · 含纪念编号卡', price: '¥49.00', status: '待发货', time: '2026-12-11 19:42', address: '重庆 · 默认收货地址占位' },
-          { id: 'ORD-20261128-03', eventId: 'ev3', title: '跨年晨光打卡赛 | 2027 限定金属章', spec: '限定金属章 · 预售早鸟款', price: '¥59.00', status: '已发货', time: '2026-11-28 14:15', address: '重庆 · 默认收货地址占位' }
+          { id: 'ORD-20261214-01', eventId: 'ev1', title: '冬至山城夜行 | 限时节气实体奖章', spec: '实体金属奖章 · 标准礼盒装', price: '¥39.00', status: '待付款', time: '2026-12-14 08:20', address: '重庆市渝中区解放碑街道 · 默认收货地址' },
+          { id: 'ORD-20261211-02', eventId: 'ev5', title: '旧街巷寻迹特辑 | 典藏双面徽章', spec: '双面珐琅奖章 · 含纪念编号卡', price: '¥49.00', status: '待发货', time: '2026-12-11 19:42', address: '重庆市渝中区解放碑街道 · 默认收货地址' },
+          { id: 'ORD-20261128-03', eventId: 'ev3', title: '跨年晨光打卡赛 | 2027 限定金属章', spec: '限定金属章 · 预售早鸟款', price: '¥59.00', status: '已发货', time: '2026-11-28 14:15', address: '重庆市渝中区解放碑街道 · 默认收货地址' }
         ],
         badgeEvents: [
           { id: 'ev1', title: '冬至山城夜行 | 限时节气实体奖章', type: '付费', price: '¥39', badgeTag: '奖章赛', rule: '夜间打卡 3 次解锁', statusTag: '上新', count: 1716, period: '12.09 - 02.08', joined: false, category: '节气特辑', endingSoon: false },
@@ -6333,7 +6333,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           <div class="shiji-splash-immersive flex-1 flex flex-col justify-between px-7 pt-10 pb-9 bg-[#FD8627] relative overflow-hidden">
             <!-- Upper Stage: Enlarged Minimalist Bean Eyes + Cat Mouth Only (Screen becomes the IP face) -->
             <div class="flex-1 flex flex-col items-center justify-start pt-[112px] relative z-10 select-none">
-              <div class="${isStatic ? '' : 'shiji-mascot-float'}">
+              <div>
                 <svg viewBox="0 0 260 118" class="w-[228px] h-[104px] block" xmlns="http://www.w3.org/2000/svg" aria-label="时迹豆豆眼与小猫嘴">
                   <!-- Left & Right Bean Eyes -->
                   <circle cx="72" cy="46" r="24" fill="#6B3418"/>
@@ -6421,7 +6421,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
             <!-- Upper Stage: Matching Minimalist Bean Eyes + Cat Mouth -->
             <div class="flex-1 flex flex-col items-center justify-start pt-[96px] relative z-10 select-none">
-              <div class="${isStatic ? '' : 'shiji-mascot-float'}">
+              <div>
                 <svg viewBox="0 0 260 118" class="w-[228px] h-[104px] block" xmlns="http://www.w3.org/2000/svg" aria-label="时迹豆豆眼与小猫嘴">
                   <circle cx="72" cy="46" r="24" fill="#6B3418"/>
                   <circle cx="188" cy="46" r="24" fill="#6B3418"/>
@@ -6559,15 +6559,38 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             ${isLogin ? '登录' : '注册并进入'}
           </button>
 
-          <div class="pt-3 space-y-3">
-            <div class="flex items-center gap-3 text-[10px] font-mono text-wfMuted">
+          <div class="pt-3 space-y-3.5">
+            <div class="flex items-center gap-3 text-[11px] text-wfMuted">
               <div class="flex-1 border-t border-wfLine"></div>
-              <span>其他方式（占位）</span>
+              <span>其他登录方式</span>
               <div class="flex-1 border-t border-wfLine"></div>
             </div>
-            <div class="flex items-center justify-center gap-5">
-              <button type="button" ${isStatic ? '' : `data-action="quick-auth" data-provider="微信"`} class="w-11 h-11 rounded-full bg-white border border-wfLine flex items-center justify-center text-[11px] font-medium text-wfInk">微信</button>
-              <button type="button" ${isStatic ? '' : `data-action="quick-auth" data-provider="Apple"`} class="w-11 h-11 rounded-full bg-white border border-wfLine flex items-center justify-center text-[11px] font-medium text-wfInk">Apple</button>
+            <div class="flex items-center justify-center gap-8">
+              <button type="button" ${isStatic ? '' : `data-action="quick-auth" data-provider="微信"`} title="微信登录" aria-label="微信登录" class="group flex flex-col items-center gap-1.5 transition active:scale-95">
+                <span class="w-12 h-12 rounded-full ${isHighFi() ? 'bg-[#FFFCF9] border border-[#EED9C4] shadow-[0_2px_8px_rgba(74,53,40,0.06)] group-hover:border-[#07C160]/50' : 'bg-white border border-wfLine'} flex items-center justify-center transition">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <!-- Stylized Dual Chat Bubbles (WeChat Recognition Icon) -->
+                    <path d="M9.6 4.5C5.7 4.5 2.5 7.2 2.5 10.6C2.5 12.5 3.5 14.2 5.2 15.3L4.5 17.6L6.9 16.4C7.8 16.6 8.7 16.7 9.6 16.7C9.9 16.7 10.2 16.7 10.5 16.7C10.2 16 10.1 15.2 10.1 14.4C10.1 11.4 12.8 9 16.2 9C16.5 9 16.8 9 17.1 9.1C16.4 6.4 13.3 4.5 9.6 4.5Z" fill="${isHighFi() ? '#07C160' : '#18181B'}"/>
+                    <circle cx="7.2" cy="9.4" r="1.05" fill="${isHighFi() ? '#FFFCF9' : '#FFFFFF'}"/>
+                    <circle cx="11.6" cy="9.4" r="1.05" fill="${isHighFi() ? '#FFFCF9' : '#FFFFFF'}"/>
+                    <path d="M16.3 10.2C13.3 10.2 10.9 12.2 10.9 14.8C10.9 17.4 13.3 19.4 16.3 19.4C17.1 19.4 17.8 19.3 18.5 19L20.4 20L19.9 18.1C21 17.3 21.7 16.1 21.7 14.8C21.7 12.2 19.3 10.2 16.3 10.2Z" fill="${isHighFi() ? '#07C160' : '#18181B'}"/>
+                    <circle cx="14.6" cy="14.2" r="0.9" fill="${isHighFi() ? '#FFFCF9' : '#FFFFFF'}"/>
+                    <circle cx="18" cy="14.2" r="0.9" fill="${isHighFi() ? '#FFFCF9' : '#FFFFFF'}"/>
+                  </svg>
+                </span>
+                <span class="text-[10.5px] font-medium text-wfMuted">微信</span>
+              </button>
+
+              <button type="button" ${isStatic ? '' : `data-action="quick-auth" data-provider="Apple"`} title="Apple 登录" aria-label="Apple 登录" class="group flex flex-col items-center gap-1.5 transition active:scale-95">
+                <span class="w-12 h-12 rounded-full ${isHighFi() ? 'bg-[#FFFCF9] border border-[#EED9C4] shadow-[0_2px_8px_rgba(74,53,40,0.06)] group-hover:border-[#4A3528]/50' : 'bg-white border border-wfLine'} flex items-center justify-center transition">
+                  <svg class="w-[22px] h-[22px]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <!-- Stylized Minimalist Apple Silhouette (Sign in with Apple Recognition Icon) -->
+                    <path d="M15.1 3.4C15.9 2.5 16.4 1.3 16.2 0.2C15.1 0.3 13.8 0.9 13 1.8C12.3 2.6 11.7 3.8 11.9 4.9C13.1 5 14.3 4.3 15.1 3.4Z" transform="translate(0 1.4)" fill="${isHighFi() ? '#4A3528' : '#18181B'}"/>
+                    <path d="M19.3 12.8C19.3 10.6 21.1 9.5 21.2 9.4C20.2 7.9 18.6 7.7 18 7.6C16.6 7.5 15.3 8.4 14.6 8.4C13.9 8.4 12.8 7.6 11.7 7.6C10.2 7.6 8.8 8.5 8 9.8C6.4 12.5 7.6 16.5 9.1 18.7C9.9 19.8 10.8 21 12 20.9C13.1 20.9 13.6 20.2 15 20.2C16.3 20.2 16.8 20.9 18 20.9C19.2 20.9 20 19.8 20.8 18.7C21.6 17.5 22 16.3 22 16.2C21.9 16.2 19.3 15.2 19.3 12.8Z" transform="translate(-2.2 0.6)" fill="${isHighFi() ? '#4A3528' : '#18181B'}"/>
+                  </svg>
+                </span>
+                <span class="text-[10.5px] font-medium text-wfMuted">Apple</span>
+              </button>
             </div>
           </div>
         </div>
@@ -7028,25 +7051,44 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       let photoArea = '';
       if (state.checkinDraft.photo) {
         photoArea = `
-          <div class="relative w-full h-44 rounded-xl overflow-hidden border border-wfLine">
-            <img src="${state.checkinDraft.photo}" alt="已上传照片" class="w-full h-full object-cover grayscale" />
-            <button type="button" ${isStatic ? '' : `data-action="clear-draft-photo"`} class="absolute top-2.5 right-2.5 bg-wfInk text-white text-[11px] px-2.5 py-1 rounded-full">移除照片</button>
+          <div class="relative w-full h-44 rounded-xl overflow-hidden border border-wfLine bg-[#FFF1E3]">
+            <img src="${state.checkinDraft.photo}" alt="已上传照片" class="w-full h-full object-cover ${isHighFi() ? '' : 'grayscale'}" />
+            <button type="button" ${isStatic ? '' : `data-action="clear-draft-photo"`} class="absolute top-2.5 right-2.5 bg-[#4A3528]/85 text-white text-[11px] px-2.5 py-1 rounded-full">移除照片</button>
           </div>`;
       } else if (state.checkinDraft.sampleAdded) {
-        photoArea = `
+        photoArea = isHighFi()
+          ? `
+          <div class="relative w-full h-44 rounded-xl overflow-hidden border border-[#F5DBC3] bg-[#FFF1E3]">
+            <img src="${resolvePhoto('comm:1_1')}" alt="示例打卡照片" class="w-full h-full object-cover block" />
+            <span class="absolute bottom-2.5 left-2.5 px-2.5 py-1 rounded-full bg-[#4A3528]/85 text-[#FFFCF9] text-[10px] font-medium">已选实拍示例</span>
+            <button type="button" ${isStatic ? '' : `data-action="clear-draft-photo"`} class="absolute top-2.5 right-2.5 bg-[#4A3528]/85 text-white text-[11px] px-2.5 py-1 rounded-full">清除</button>
+          </div>`
+          : `
           <div class="relative w-full h-44 rounded-xl wf-placeholder flex flex-col items-center justify-center gap-1.5">
             <span class="px-2.5 py-1 rounded bg-white border border-wfLine text-xs font-mono text-wfInk">已选实拍图 · 4:3</span>
             <button type="button" ${isStatic ? '' : `data-action="clear-draft-photo"`} class="absolute top-2.5 right-2.5 bg-wfInk text-white text-[11px] px-2.5 py-1 rounded-full">清除</button>
           </div>`;
       } else {
-        photoArea = `
+        photoArea = isHighFi()
+          ? `
+          <div class="w-full h-44 rounded-2xl bg-[#FFF6EC] border-2 border-dashed border-[#E8C8A8] flex flex-col items-center justify-center gap-2.5">
+            <div class="w-11 h-11 rounded-full bg-[#FFF1E3] text-[#FD8627] flex items-center justify-center">
+              <i data-lucide="camera" class="w-5 h-5"></i>
+            </div>
+            <div class="flex items-center gap-2">
+              <button type="button" ${isStatic ? '' : `data-action="pick-photo"`} class="px-4 py-1.5 rounded-full bg-[#FD8627] text-white text-xs font-semibold">+ 添加照片</button>
+              <button type="button" ${isStatic ? '' : `data-action="use-sample-photo"`} class="px-3.5 py-1.5 rounded-full bg-white text-[#4A3528] border border-[#E8C8A8] text-xs font-medium">使用示例照片</button>
+            </div>
+            <p class="text-[11px] text-[#8C6F5A]">拍照或从相册选择（可选）</p>
+          </div>`
+          : `
           <div class="w-full h-44 rounded-xl wf-placeholder flex flex-col items-center justify-center gap-2.5">
             <div class="w-10 h-10 rounded-full bg-white border border-wfLine flex items-center justify-center text-wfMuted">
               <i data-lucide="camera" class="w-5 h-5"></i>
             </div>
             <div class="flex items-center gap-2">
               <button type="button" ${isStatic ? '' : `data-action="pick-photo"`} class="px-3.5 py-1.5 rounded-full bg-wfInk text-white text-xs font-medium">+ 添加照片</button>
-              <button type="button" ${isStatic ? '' : `data-action="use-sample-photo"`} class="px-3 py-1.5 rounded-full bg-white text-wfMuted border border-wfLine text-xs">填充占位图</button>
+              <button type="button" ${isStatic ? '' : `data-action="use-sample-photo"`} class="px-3 py-1.5 rounded-full bg-white text-wfMuted border border-wfLine text-xs">使用示例照片</button>
             </div>
           </div>`;
       }
@@ -8088,10 +8130,15 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
               <button type="button" ${isStatic ? '' : `data-action="open-edit-record" data-id="${rec.id}"`} class="group relative aspect-square rounded-lg overflow-hidden border border-wfLine bg-white text-left hover:border-wfInk transition">
                 ${rec.photo
                   ? `<img src="${resolvePhoto(rec.photo)}" alt="${escapeHtml(rec.place)}" class="w-full h-full object-cover ${isHighFi() ? '' : 'grayscale'}" />`
-                  : `<div class="w-full h-full wf-placeholder flex flex-col items-center justify-center p-1.5">
-                       <i data-lucide="image" class="${cols === 4 ? 'w-3.5 h-3.5' : 'w-4 h-4'} text-wfMuted opacity-70"></i>
-                       ${cols === 3 ? `<span class="mt-1 text-[9px] text-wfMuted line-clamp-1 px-1">${escapeHtml(rec.period || '打卡')}</span>` : ''}
-                     </div>`
+                  : (isHighFi()
+                      ? `<div class="w-full h-full bg-[#FFF1E3] flex flex-col items-center justify-center p-1.5">
+                           <i data-lucide="sparkles" class="${cols === 4 ? 'w-3.5 h-3.5' : 'w-4 h-4'} text-[#FD8627]"></i>
+                           ${cols === 3 ? `<span class="mt-1 text-[9px] font-medium text-[#8C6F5A] line-clamp-1 px-1">${escapeHtml(rec.period || '纯文字记录')}</span>` : ''}
+                         </div>`
+                      : `<div class="w-full h-full wf-placeholder flex flex-col items-center justify-center p-1.5">
+                           <i data-lucide="image" class="${cols === 4 ? 'w-3.5 h-3.5' : 'w-4 h-4'} text-wfMuted opacity-70"></i>
+                           ${cols === 3 ? `<span class="mt-1 text-[9px] text-wfMuted line-clamp-1 px-1">${escapeHtml(rec.period || '打卡')}</span>` : ''}
+                         </div>`)
                 }
                 <span class="absolute top-1 left-1 px-1 py-0.5 rounded bg-white/90 border border-wfLine/70 font-mono text-[8px] font-semibold text-wfInk leading-none">${escapeHtml(rec.time)}</span>
                 <span class="absolute top-1 right-1 w-4 h-4 rounded-full bg-wfInk/80 text-white flex items-center justify-center opacity-80 group-hover:opacity-100">
@@ -8494,7 +8541,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
               <span class="text-sm font-semibold text-wfInk">两周前 · 0 条</span>
               <span class="text-[10px] font-mono text-wfMuted">2 WEEKS AGO</span>
             </div>
-            <div class="h-10 rounded-lg bg-wfBg border border-dashed border-wfLine flex items-center justify-center text-xs text-wfMuted">空白占位条</div>
+            <div class="h-10 rounded-xl ${isHighFi() ? 'bg-[#FFF6EC] border border-dashed border-[#E8C8A8] text-[#8C6F5A]' : 'bg-wfBg border border-dashed border-wfLine text-wfMuted'} flex items-center justify-center text-xs">该周暂未留下打卡痕迹</div>
           </div>
         </div>
       `;
@@ -8618,15 +8665,17 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
           <!-- Orange Semicircle Mascot Draggable Bottom Sheet (Extended 110px skirt prevents pull-up gap; 3 facial expressions + hollow cat ears) -->
           <div ${isStatic ? '' : 'id="map-bottom-sheet"'} class="absolute -bottom-[110px] left-0 right-0 z-[450] ${isHighFi() ? 'bg-[#FD8627]' : 'bg-white border-t-2 border-wfInk'} px-4 pt-2.5 pb-[124px] space-y-2.5 transition-transform duration-300 ease-out select-none ${!isStatic && state.mapSheetHidden ? 'translate-y-[calc(100%-174px)]' : 'translate-y-0'}" style="border-radius: 50% 50% 0 0 / 68px 68px 0 0; touch-action:none;">
-            <!-- Mascot Hollow Cat Ears Seamlessly Fitted to the 390px Semicircle Dome -->
+            <!-- Mascot Solid Cat Ears with Warm Cream Inner Ear Fill (Seamlessly Fitted to the 390px Semicircle Dome) -->
             <svg class="pointer-events-none select-none absolute left-0 right-0 -top-[28px] w-full h-[76px] overflow-visible" viewBox="0 0 390 76" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
               ${isHighFi()
-                ? `<path fill-rule="evenodd" d="M46 66 C44 36, 54 6, 74 4 C90 2, 114 18, 128 36 L124 62 Z M64 42 C63 28, 69 17, 77 16 C85 15, 96 23, 104 33 Q83 34, 64 42 Z" fill="#FD8627"/>
-                   <path fill-rule="evenodd" d="M344 66 C346 36, 336 6, 316 4 C300 2, 276 18, 262 36 L266 62 Z M326 42 C327 28, 321 17, 313 16 C305 15, 294 23, 286 33 Q307 34, 326 42 Z" fill="#FD8627"/>`
-                : `<path d="M50 52 C48 30, 56 6, 74 4 C90 2, 112 18, 124 34" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-                   <path d="M64 42 C63 28, 69 17, 77 16 C85 15, 96 23, 104 33 Q83 34, 64 42 Z" fill="none" stroke="#18181B" stroke-width="1.6" stroke-linejoin="round"/>
-                   <path d="M340 52 C342 30, 334 6, 316 4 C300 2, 278 18, 266 34" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-                   <path d="M326 42 C327 28, 321 17, 313 16 C305 15, 294 23, 286 33 Q307 34, 326 42 Z" fill="none" stroke="#18181B" stroke-width="1.6" stroke-linejoin="round"/>`}
+                ? `<path d="M46 66 C44 36, 54 6, 74 4 C90 2, 114 18, 128 36 L124 62 Z" fill="#FD8627"/>
+                   <path d="M64 42 C63 28, 69 17, 77 16 C85 15, 96 23, 104 33 Q83 34, 64 42 Z" fill="#FFF1E3"/>
+                   <path d="M344 66 C346 36, 336 6, 316 4 C300 2, 276 18, 262 36 L266 62 Z" fill="#FD8627"/>
+                   <path d="M326 42 C327 28, 321 17, 313 16 C305 15, 294 23, 286 33 Q307 34, 326 42 Z" fill="#FFF1E3"/>`
+                : `<path d="M50 52 C48 30, 56 6, 74 4 C90 2, 112 18, 124 34 Z" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                   <path d="M64 42 C63 28, 69 17, 77 16 C85 15, 96 23, 104 33 Q83 34, 64 42 Z" fill="#F4F4F5" stroke="#18181B" stroke-width="1.6" stroke-linejoin="round"/>
+                   <path d="M340 52 C342 30, 334 6, 316 4 C300 2, 278 18, 266 34 Z" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                   <path d="M326 42 C327 28, 321 17, 313 16 C305 15, 294 23, 286 33 Q307 34, 326 42 Z" fill="#F4F4F5" stroke="#18181B" stroke-width="1.6" stroke-linejoin="round"/>`}
             </svg>
             <!-- Top Mascot Expression Dome & Drag Handle -->
             <div ${isStatic ? '' : 'id="map-sheet-drag-handle"'} class="flex flex-col items-center justify-center cursor-grab active:cursor-grabbing">
@@ -8956,10 +9005,9 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                   </div>
                 </div>
 
-                <!-- Bento Top Showcase Card with Concave Cutout -->
-                <div class="hifi-cutout-card bg-[#FD8627] text-[#FFFCF9] p-4">
-                  ${renderCutoutCorner('#4A3528', isStatic ? '' : 'data-action="nav" data-to="badge-rank"', '#FFF1E3', '#4A3528', 'arrow-up-right', '查看排行榜')}
-                  <div class="flex items-center gap-2 pr-16">
+                <!-- Complete Rounded Orange Showcase Card -->
+                <div class="rounded-[26px] bg-[#FD8627] text-[#FFFCF9] p-4">
+                  <div class="flex items-center gap-2">
                     <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#4A3528] text-[#FFF1E3] text-[10px] font-bold tracking-wide">
                       <i data-lucide="award" class="w-3 h-3"></i>
                       <span>${escapeHtml(state.profileInfo.name)} 的勋章馆</span>
@@ -9623,7 +9671,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                        <div class="space-y-2">${leftCards}</div>
                        <div class="space-y-2">${rightCards}</div>
                      </div>`
-                  : `<div class="py-14 text-center text-xs text-wfMuted">暂无${escapeHtml(state.profileSubTab)}内容占位</div>`
+                  : `<div class="py-14 text-center text-xs text-wfMuted">暂无${escapeHtml(state.profileSubTab)}内容</div>`
                 }
               </div>
             </div>
@@ -9716,7 +9764,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
               <i data-lucide="arrow-left" class="w-4 h-4"></i>
             </button>
             <span class="text-sm font-semibold">${escapeHtml(state.qrMode)}</span>
-            <button type="button" ${isStatic ? '' : `data-action="toast" data-msg="从相册选取二维码占位"`} class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-xs text-white">相册</button>
+            <button type="button" ${isStatic ? '' : `data-action="toast" data-msg="已打开系统相册选择二维码"`} class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-xs text-white">相册</button>
           </div>
 
           <!-- Center Viewfinder -->
@@ -9767,9 +9815,9 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       const p = state.profileInfo;
       const isDark = state.shareCardTheme === 'dark';
       const channels = [
-        { k: '保存图片', icon: 'download', msg: '已保存个人名片占位图' },
-        { k: '微信好友', icon: 'message-circle', msg: '已唤起微信好友分享占位' },
-        { k: '朋友圈', icon: 'aperture', msg: '已唤起朋友圈分享占位' },
+        { k: '保存图片', icon: 'download', msg: '已保存个人名片到相册' },
+        { k: '微信好友', icon: 'message-circle', msg: '已唤起微信好友分享' },
+        { k: '朋友圈', icon: 'aperture', msg: '已唤起朋友圈分享' },
         { k: '复制链接', icon: 'link', msg: '主页链接已复制' }
       ];
       return `
@@ -9806,7 +9854,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 <!-- Low-Fi Wireframe QR Code Box -->
                 <div class="py-4 rounded-xl border border-dashed flex flex-col items-center justify-center gap-3 ${isDark ? 'bg-white/5 border-white/25' : 'bg-wfBg border-wfLine'}">
                   <div class="w-40 h-40 p-2.5 rounded-xl bg-white border border-wfLine flex items-center justify-center">
-                    <svg viewBox="0 0 120 120" class="w-full h-full" aria-label="低保真二维码占位">
+                    <svg viewBox="0 0 120 120" class="w-full h-full" aria-label="个人主页二维码">
                       <rect x="4" y="4" width="32" height="32" rx="3" fill="none" stroke="#18181B" stroke-width="5"/>
                       <rect x="13" y="13" width="14" height="14" fill="#18181B"/>
                       <rect x="84" y="4" width="32" height="32" rx="3" fill="none" stroke="#18181B" stroke-width="5"/>
@@ -10369,7 +10417,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 <i data-lucide="arrow-left" class="w-4 h-4"></i>
               </button>
               <div class="flex items-center gap-2">
-                <button type="button" ${isStatic ? '' : `data-action="toggle-report-sound"`} title="音效开关占位" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white">
+                <button type="button" ${isStatic ? '' : `data-action="toggle-report-sound"`} title="背景音效开关" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white">
                   <i data-lucide="${state.reportSoundOn ? 'volume-2' : 'volume-x'}" class="w-4 h-4"></i>
                 </button>
                 <button type="button" ${isStatic ? '' : `data-action="open-long-image"`} title="分享报告" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white">
@@ -10492,18 +10540,16 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           <!-- Xiaohongshu-style Low-Fi Top Bar (No Refresh Button, Expandable Search Bar) -->
           ${topBarHtml}
 
-          <!-- Pull-to-Refresh Floating Indicator (Like Ref Image 2) -->
+          <!-- Pull-to-Refresh Floating Indicator (Hidden by Default, Reveals Only on Pull-Down) -->
           <div id="comm-ptr-indicator" class="pointer-events-none absolute top-14 left-1/2 -translate-x-1/2 z-30 transition-all duration-200 ${state.communityRefreshing ? 'opacity-100 translate-y-2' : 'opacity-0 -translate-y-4'}">
-            <div class="w-9 h-9 rounded-full bg-white border border-wfLine shadow-md flex items-center justify-center text-wfInk">
-              <i data-lucide="rotate-cw" class="w-4 h-4 ${state.communityRefreshing ? 'wf-spin' : ''}"></i>
+            <div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full ${isHighFi() ? 'bg-[#FFFCF9]/95 border-[#EED9C4] text-[#4A3528]' : 'bg-white border-wfLine text-wfInk'} border shadow-md whitespace-nowrap">
+              <i data-lucide="rotate-cw" class="w-3.5 h-3.5 ${state.communityRefreshing ? 'wf-spin' : ''}"></i>
+              <span ${isStatic ? '' : 'id="comm-ptr-hint"'} class="text-[11px] font-medium">${state.communityRefreshing ? '正在刷新推送...' : '下拉刷新推送'}</span>
             </div>
           </div>
 
           <!-- Scrollable Staggered 2-Column Masonry Waterfall -->
           <div ${isStatic ? '' : 'id="community-scroll-area"'} class="screen-scroll px-2 pt-2 pb-16">
-            <div class="text-center pb-1.5 select-none">
-              <span ${isStatic ? '' : 'id="comm-ptr-hint"'} class="inline-block text-[10px] font-mono text-wfMuted cursor-pointer">↓ 下拉刷新推送</span>
-            </div>
             <div id="comm-waterfall-grid">
               ${visibleItems.length > 0
                 ? `<div class="grid grid-cols-2 gap-2 items-start">
@@ -10552,8 +10598,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
               <i data-lucide="chevron-left" class="w-5 h-5"></i>
             </button>
             <div class="flex-1 flex items-center gap-2 bg-wfBg rounded-full px-3.5 py-2 border border-wfLine">
-              <input ${isStatic ? 'readonly' : 'id="comm-search-page-input"'} type="text" value="${escapeHtml(state.communitySearchQuery)}" placeholder="搜索动态标题或作者占位…" class="flex-1 min-w-0 text-xs text-wfInk placeholder:text-wfMuted bg-transparent focus:outline-none" />
-              <button type="button" ${isStatic ? '' : `data-action="toast" data-msg="以图搜动态占位"`} class="text-wfMuted hover:text-wfInk shrink-0">
+              <input ${isStatic ? 'readonly' : 'id="comm-search-page-input"'} type="text" value="${escapeHtml(state.communitySearchQuery)}" placeholder="搜索动态、地点或感兴趣的话题…" class="flex-1 min-w-0 text-xs text-wfInk placeholder:text-wfMuted bg-transparent focus:outline-none" />
+              <button type="button" ${isStatic ? '' : `data-action="toast" data-msg="已开启识图搜索"`} class="text-wfMuted hover:text-wfInk shrink-0">
                 <i data-lucide="camera" class="w-4 h-4"></i>
               </button>
               <span class="w-px h-3.5 bg-wfLine"></span>
@@ -10593,7 +10639,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
           <!-- Bottom Voice Search Placeholder (Reference 2) -->
           <div class="px-5 py-5 border-t border-wfLine/70 bg-wfCanvas flex flex-col items-center gap-2.5 shrink-0">
-            <p class="text-[11px] text-wfMuted">按住提问 · 语音搜索占位</p>
+            <p class="text-[11px] text-wfMuted">按住说话 · 语音搜索</p>
             <button type="button" ${isStatic ? '' : `data-action="toast" data-msg="语音搜索演示"`} class="w-20 h-10 rounded-full bg-white border border-wfLine shadow-sm flex items-center justify-center text-wfInk hover:bg-wfBg">
               <i data-lucide="mic" class="w-4 h-4"></i>
             </button>
@@ -10636,7 +10682,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
               <button type="button" ${isStatic ? '' : `data-action="toggle-follow-post" data-id="${post.id}"`} class="px-3 py-1 rounded-full text-[11px] font-medium border transition ${post.followed ? 'bg-wfBg text-wfMuted border-wfLine' : 'bg-wfInk text-white border-wfInk'}">
                 ${post.followed ? '已关注' : '+ 关注'}
               </button>
-              <button type="button" ${isStatic ? '' : `data-action="toast" data-msg="分享动态占位"`} class="w-7 h-7 rounded-full flex items-center justify-center text-wfInk hover:bg-wfBg">
+              <button type="button" ${isStatic ? '' : `data-action="toast" data-msg="已复制动态分享链接"`} class="w-7 h-7 rounded-full flex items-center justify-center text-wfInk hover:bg-wfBg">
                 <i data-lucide="share-2" class="w-4 h-4"></i>
               </button>
             </div>
@@ -10760,12 +10806,22 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     function renderPostComposeScreen(isStatic = false) {
       const d = state.composeDraft;
       const tags = ['# 日常痕迹', '# 城市漫游', '# 独立书店', '# 逛展记录', '# 咖啡角落'];
-      const photoBoxes = Array.from({ length: d.photos }, (_, i) => `
+      const composeSamples = ['comm:1_1', 'comm:2_1', 'comm:3_1', 'comm:4_1'];
+      const photoBoxes = Array.from({ length: d.photos }, (_, i) => {
+        const sampleKey = composeSamples[i % composeSamples.length];
+        return isHighFi()
+          ? `
+        <div class="relative w-20 h-24 rounded-xl overflow-hidden bg-[#FFF1E3] border border-[#F5DBC3] shrink-0">
+          <img src="${resolvePhoto(sampleKey)}" alt="已选图片 ${i + 1}" class="w-full h-full object-cover block" />
+          <span class="absolute bottom-1 left-1 px-1.5 py-0.5 rounded-full bg-[#4A3528]/75 text-[#FFFCF9] text-[9px] font-mono leading-none">${i + 1}</span>
+          ${i > 0 && !isStatic ? `<button type="button" data-action="remove-compose-photo" class="absolute top-1 right-1 w-5 h-5 rounded-full bg-[#4A3528]/85 text-white text-[10px] flex items-center justify-center">×</button>` : ''}
+        </div>`
+          : `
         <div class="relative w-20 h-24 rounded-xl wf-placeholder border border-dashed border-wfLine flex flex-col items-center justify-center shrink-0">
           <span class="text-[9px] font-mono text-wfMuted bg-white/90 px-1 rounded">图 ${i + 1}</span>
           ${i > 0 && !isStatic ? `<button type="button" data-action="remove-compose-photo" class="absolute -top-1.5 -right-1.5 w-5 h-5 rounded-full bg-wfInk text-white text-[10px] flex items-center justify-center">×</button>` : ''}
-        </div>
-      `).join('');
+        </div>`;
+      }).join('');
 
       return `
         <div class="flex-1 flex flex-col min-h-0 bg-white">
@@ -10786,15 +10842,15 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
               ${d.photos < 4 ? `
                 <button type="button" ${isStatic ? '' : `data-action="add-compose-photo"`} class="w-20 h-24 rounded-xl bg-wfBg border border-dashed border-wfLine hover:border-wfInk flex flex-col items-center justify-center gap-1 text-wfMuted hover:text-wfInk shrink-0 transition">
                   <i data-lucide="plus" class="w-5 h-5"></i>
-                  <span class="text-[10px]">添加占位</span>
+                  <span class="text-[10px]">添加照片</span>
                 </button>
               ` : ''}
             </div>
 
             <!-- Title & Body Inputs -->
             <div class="space-y-2.5 border-b border-wfLine pb-4">
-              <input ${isStatic ? 'disabled' : 'id="compose-title-input"'} type="text" value="${escapeHtml(d.title)}" placeholder="填写标题（低保真标题占位）" class="w-full text-sm font-semibold text-wfInk placeholder:text-wfMuted focus:outline-none" />
-              <textarea ${isStatic ? 'disabled' : 'id="compose-body-input"'} rows="5" placeholder="添加正文内容占位，记录今天的见闻与痕迹…" class="w-full text-xs text-wfInk placeholder:text-wfMuted leading-relaxed focus:outline-none resize-none">${escapeHtml(d.body)}</textarea>
+              <input ${isStatic ? 'disabled' : 'id="compose-title-input"'} type="text" value="${escapeHtml(d.title)}" placeholder="填写标题，记录此刻灵感…" class="w-full text-sm font-semibold text-wfInk placeholder:text-wfMuted focus:outline-none" />
+              <textarea ${isStatic ? 'disabled' : 'id="compose-body-input"'} rows="5" placeholder="分享今天的见闻、心情或打卡小记…" class="w-full text-xs text-wfInk placeholder:text-wfMuted leading-relaxed focus:outline-none resize-none">${escapeHtml(d.body)}</textarea>
             </div>
 
             <!-- Topic Tags -->
@@ -10810,7 +10866,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
             <!-- Location & Visibility Rows -->
             <div class="rounded-xl border border-wfLine divide-y divide-wfLine/70 overflow-hidden">
-              <button type="button" ${isStatic ? '' : `data-action="toast" data-msg="选择关联打卡点位占位"`} class="w-full px-3.5 py-3 flex items-center justify-between text-xs hover:bg-wfBg transition">
+              <button type="button" ${isStatic ? '' : `data-action="toast" data-msg="已关联附近打卡点位"`} class="w-full px-3.5 py-3 flex items-center justify-between text-xs hover:bg-wfBg transition">
                 <span class="flex items-center gap-2 text-wfInk font-medium"><i data-lucide="map-pin" class="w-4 h-4"></i><span>添加地点</span></span>
                 <span class="flex items-center gap-1 text-wfMuted">${escapeHtml(d.location)}<i data-lucide="chevron-right" class="w-3.5 h-3.5"></i></span>
               </button>
@@ -10939,7 +10995,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
             <!-- Recommended List -->
             <div class="space-y-2">
-              <p class="text-[11px] font-medium text-wfMuted px-1">可能认识的同好 · 占位列表</p>
+              <p class="text-[11px] font-medium text-wfMuted px-1">可能认识的同好</p>
               <div class="bg-white rounded-2xl border border-wfLine divide-y divide-wfLine/70 overflow-hidden">
                 ${state.friendSuggestions.map(u => `
                   <div class="p-3.5 flex items-center justify-between gap-3">
@@ -11037,9 +11093,13 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
             ${state.draftItems.length > 0 ? state.draftItems.map(d => `
               <div class="bg-white rounded-xl border border-wfLine p-3 flex gap-3 items-center">
-                <div class="w-16 h-16 rounded-lg wf-placeholder border border-dashed border-wfLine flex items-center justify-center shrink-0">
-                  <span class="text-[9px] font-mono text-wfMuted bg-white/90 px-1 rounded">${d.ratio}</span>
-                </div>
+                ${isHighFi()
+                  ? `<div class="w-16 h-16 rounded-xl overflow-hidden bg-[#FFF1E3] border border-[#F5DBC3]/80 shrink-0">
+                       <img src="${resolvePhoto(d.cover || 'draft:1')}" alt="${escapeHtml(d.title)}" class="w-full h-full object-cover block" />
+                     </div>`
+                  : `<div class="w-16 h-16 rounded-lg wf-placeholder border border-dashed border-wfLine flex items-center justify-center shrink-0">
+                       <span class="text-[9px] font-mono text-wfMuted bg-white/90 px-1 rounded">${d.ratio}</span>
+                     </div>`}
                 <div class="flex-1 min-w-0 space-y-1">
                   <p class="text-xs font-semibold text-wfInk truncate">${escapeHtml(d.title)}</p>
                   <p class="text-[10px] font-mono text-wfMuted">保存于 ${escapeHtml(d.time)}</p>
@@ -11177,13 +11237,20 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           <div class="p-4 space-y-2.5">
             ${items.length > 0 ? items.map(h => {
               const post = h.type === '动态' ? (state.communityItems || []).find(p => p.id === h.targetId) : null;
-              const titleText = post ? post.title : (h.title || '');
+              const spot = h.type === '点位' ? SPOTS.find(s => s.id === h.targetId) : null;
+              const titleText = post ? post.title : (spot ? spot.name : (h.title || ''));
               const metaText = h.meta || (h.viewedAt ? `${h.viewedAt} · ${h.type}` : h.type);
+              const thumbSrc = post ? ((post.images && post.images[0]) || post.cover || 'comm:1_1') : (spot ? (spot.photo || './1.jpg') : 'comm:1_1');
               return `
               <button type="button" ${isStatic ? '' : `data-action="open-history-item" data-to="${h.to}" data-id="${h.targetId}"`} class="w-full text-left bg-white rounded-xl border border-wfLine p-3 flex items-center gap-3 hover:border-wfInk transition">
-                <div class="w-14 h-14 rounded-lg wf-placeholder border border-dashed border-wfLine flex items-center justify-center shrink-0">
-                  <span class="text-[9px] font-mono text-wfMuted bg-white/90 px-1 rounded">${h.type}</span>
-                </div>
+                ${isHighFi()
+                  ? `<div class="relative w-14 h-14 rounded-xl overflow-hidden bg-[#FFF1E3] border border-[#F5DBC3]/80 shrink-0">
+                       <img src="${resolvePhoto(thumbSrc)}" alt="${escapeHtml(titleText)}" class="w-full h-full object-cover block" />
+                       <span class="absolute bottom-0.5 right-0.5 px-1 py-0.5 rounded bg-[#4A3528]/80 text-[#FFFCF9] text-[8px] leading-none">${escapeHtml(h.type)}</span>
+                     </div>`
+                  : `<div class="w-14 h-14 rounded-lg wf-placeholder border border-dashed border-wfLine flex items-center justify-center shrink-0">
+                       <span class="text-[9px] font-mono text-wfMuted bg-white/90 px-1 rounded">${h.type}</span>
+                     </div>`}
                 <div class="flex-1 min-w-0">
                   <p class="text-xs font-semibold text-wfInk truncate">${escapeHtml(titleText)}</p>
                   <p class="text-[10px] font-mono text-wfMuted mt-1">${escapeHtml(metaText)}</p>
@@ -11206,7 +11273,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
               <i data-lucide="arrow-left" class="w-4 h-4"></i>
             </button>
             <span class="text-sm font-bold text-wfInk">我的下载</span>
-            <button type="button" ${isStatic ? '' : `data-action="toast" data-msg="已导出全部本地文件占位"`} class="text-xs text-wfMuted hover:text-wfInk">全部导出</button>
+            <button type="button" ${isStatic ? '' : `data-action="toast" data-msg="已导出全部离线文件"`} class="text-xs text-wfMuted hover:text-wfInk">全部导出</button>
           </div>
 
           <div class="p-4 space-y-3">
@@ -11230,7 +11297,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                       </div>
                     </div>
                     <div class="flex items-center gap-1.5 shrink-0">
-                      <button type="button" ${isStatic ? '' : `data-action="toast" data-msg="预览 ${escapeHtml(f.name)} 占位"`} class="px-2.5 py-1 rounded-md bg-wfBg border border-wfLine text-[10px] text-wfInk">查看</button>
+                      <button type="button" ${isStatic ? '' : `data-action="toast" data-msg="正在打开 ${escapeHtml(f.name)}"`} class="px-2.5 py-1 rounded-md bg-wfBg border border-wfLine text-[10px] text-wfInk">查看</button>
                       <button type="button" ${isStatic ? '' : `data-action="delete-download" data-id="${f.id}"`} class="px-2 py-1 rounded-md border border-wfLine text-[10px] text-wfMuted hover:text-wfInk">删</button>
                     </div>
                   </div>
@@ -11284,7 +11351,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                   { k: '相机与相册权限', v: '已授权' },
                   { k: '轻提醒通知权限', v: '已开启' }
                 ].map(item => `
-                  <button type="button" ${isStatic ? '' : `data-action="toast" data-msg="跳转系统${item.k}设置占位"`} class="w-full p-3.5 flex items-center justify-between text-xs hover:bg-wfBg transition">
+                  <button type="button" ${isStatic ? '' : `data-action="toast" data-msg="正在前往系统「${item.k}」设置"`} class="w-full p-3.5 flex items-center justify-between text-xs hover:bg-wfBg transition">
                     <span class="font-medium text-wfInk">${item.k}</span>
                     <span class="flex items-center gap-1 text-[11px] text-wfMuted">${item.v}<i data-lucide="chevron-right" class="w-3.5 h-3.5"></i></span>
                   </button>
@@ -11352,7 +11419,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     `}
                   </div>
 
-                  <button type="button" ${isStatic ? '' : `data-action="toast" data-msg="已添加「${w.title}」到桌面占位"`} class="w-full py-2 rounded-xl bg-wfInk text-white text-xs font-medium hover:opacity-90 transition">
+                  <button type="button" ${isStatic ? '' : `data-action="toast" data-msg="已将「${w.title}」添加到桌面"`} class="w-full py-2 rounded-xl bg-wfInk text-white text-xs font-medium hover:opacity-90 transition">
                     添加到桌面
                   </button>
                 </div>
@@ -11394,7 +11461,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                   { k: '数据同步', i: 'refresh-cw' },
                   { k: '意见反馈', i: 'message-square' }
                 ].map(item => `
-                  <button type="button" ${isStatic ? '' : `data-action="toast" data-msg="进入${item.k}占位"`} class="bg-white rounded-xl border border-wfLine py-3 px-1 flex flex-col items-center gap-1.5 hover:border-wfInk transition">
+                  <button type="button" ${isStatic ? '' : `data-action="toast" data-msg="已打开「${item.k}」"`} class="bg-white rounded-xl border border-wfLine py-3 px-1 flex flex-col items-center gap-1.5 hover:border-wfInk transition">
                     <i data-lucide="${item.i}" class="w-4 h-4 text-wfInk"></i>
                     <span class="text-[10px] text-wfInk">${item.k}</span>
                   </button>
@@ -11422,8 +11489,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           </div>
 
           <div class="p-4 bg-white border-t border-wfLine grid grid-cols-2 gap-2.5">
-            <button type="button" ${isStatic ? '' : `data-action="toast" data-msg="正在接入在线客服占位"`} class="py-2.5 rounded-xl bg-wfBg border border-wfLine text-xs font-medium text-wfInk">联系在线客服</button>
-            <button type="button" ${isStatic ? '' : `data-action="toast" data-msg="打开意见反馈表单占位"`} class="py-2.5 rounded-xl bg-wfInk text-white text-xs font-semibold">提交问题反馈</button>
+            <button type="button" ${isStatic ? '' : `data-action="toast" data-msg="正在为您转接在线客服…"`} class="py-2.5 rounded-xl bg-wfBg border border-wfLine text-xs font-medium text-wfInk">联系在线客服</button>
+            <button type="button" ${isStatic ? '' : `data-action="toast" data-msg="已打开意见反馈表单"`} class="py-2.5 rounded-xl bg-wfInk text-white text-xs font-semibold">提交问题反馈</button>
           </div>
         </div>
       `;
@@ -11991,11 +12058,11 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
     function renderOrderDetailScreen(isStatic = false) {
       const ord = state.eventOrders.find(o => o.id === state.selectedOrderId) || state.eventOrders[0] || {
-        id: 'ORD-20261214-01', title: '冬至山城夜行 | 限时节气实体奖章', spec: '实体金属奖章 · 标准礼盒装', price: '¥39.00', status: '待付款', time: '2026-12-14 08:20', address: '重庆 · 默认收货地址占位'
+        id: 'ORD-20261214-01', title: '冬至山城夜行 | 限时节气实体奖章', spec: '实体金属奖章 · 标准礼盒装', price: '¥39.00', status: '待付款', time: '2026-12-14 08:20', address: '重庆市渝中区解放碑街道 · 默认收货地址'
       };
       const addr = state.shippingAddress;
       const statusHint = {
-        '待付款': '请在 24 小时内完成模拟支付，逾期订单将自动关闭。',
+        '待付款': '请在 24 小时内完成支付，逾期订单将自动关闭。',
         '待发货': '已收到付款，完成活动打卡任务后 7 个工作日内寄出。',
         '已发货': '重庆分拨中心已发出，请注意查收实体奖章包裹。',
         '已完成': '订单已签收完成，实体奖章已同步收录至勋章墙。'
@@ -12038,9 +12105,13 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             <!-- Purchased Medal Info -->
             <div class="bg-white rounded-xl border border-wfLine p-3.5 space-y-3">
               <div class="flex items-start gap-3">
-                <div class="w-16 h-16 rounded-lg wf-placeholder shrink-0 flex items-center justify-center">
-                  <span class="text-[9px] font-mono text-wfInk bg-white/90 px-1 rounded">奖章</span>
-                </div>
+                ${isHighFi()
+                  ? `<div class="w-16 h-16 rounded-lg overflow-hidden bg-[#FFF1E3] shrink-0">
+                       <img src="${resolvePhoto('./5.jpg')}" alt="纪念奖章" class="w-full h-full object-cover block" />
+                     </div>`
+                  : `<div class="w-16 h-16 rounded-lg wf-placeholder shrink-0 flex items-center justify-center">
+                       <span class="text-[9px] font-mono text-wfInk bg-white/90 px-1 rounded">奖章</span>
+                     </div>`}
                 <div class="flex-1 min-w-0">
                   <h3 class="text-xs font-bold text-wfInk leading-snug">${escapeHtml(ord.title)}</h3>
                   <p class="text-[10px] text-wfMuted mt-1">${escapeHtml(ord.spec)}</p>
@@ -12488,10 +12559,15 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
               <div class="w-full h-36 rounded-xl overflow-hidden border border-wfLine relative">
                 ${d.photo
                   ? `<img src="${resolvePhoto(d.photo)}" alt="打卡照片" class="w-full h-full object-cover ${isHighFi() ? '' : 'grayscale'}" />`
-                  : `<div class="w-full h-full wf-placeholder flex flex-col items-center justify-center gap-1">
-                       <i data-lucide="image" class="w-6 h-6 text-wfMuted"></i>
-                       <span class="text-[10px] font-mono text-wfMuted">打卡记录照片</span>
-                     </div>`
+                  : (isHighFi()
+                      ? `<div class="w-full h-full bg-[#FFF1E3] flex flex-col items-center justify-center gap-1.5">
+                           <i data-lucide="sparkles" class="w-6 h-6 text-[#FD8627]"></i>
+                           <span class="text-[11px] font-medium text-[#8C6F5A]">纯文字打卡记录</span>
+                         </div>`
+                      : `<div class="w-full h-full wf-placeholder flex flex-col items-center justify-center gap-1">
+                           <i data-lucide="image" class="w-6 h-6 text-wfMuted"></i>
+                           <span class="text-[10px] font-mono text-wfMuted">打卡记录照片</span>
+                         </div>`)
                 }
                 <span class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-white/90 border border-wfLine text-[10px] font-mono font-semibold text-wfInk">${escapeHtml(d.date)} · ${escapeHtml(d.time)}</span>
               </div>
@@ -13389,10 +13465,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       const hint = document.getElementById('comm-ptr-hint');
       if (!scroller) return;
 
-      if (hint) {
-        hint.addEventListener('click', () => triggerCommunityRefresh());
-      }
-
       // Prevent native image drag inside waterfall from hijacking mouse pull-to-refresh
       scroller.addEventListener('dragstart', (e) => {
         if (scroller.scrollTop <= 2) e.preventDefault();
@@ -13418,7 +13490,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           grid.style.transform = `translateY(${Math.round(pullDist * 0.42)}px)`;
         }
         if (hint) {
-          hint.textContent = pullDist >= 40 ? '↑ 松手立即刷新' : '↓ 下拉刷新推送';
+          hint.textContent = pullDist >= 40 ? '松手立即刷新' : '下拉刷新推送';
         }
         return true;
       };
@@ -13433,7 +13505,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           grid.style.transform = 'translateY(0px)';
         }
         if (hint && !state.communityRefreshing) {
-          hint.textContent = '↓ 下拉刷新推送';
+          hint.textContent = '下拉刷新推送';
         }
       };
 
@@ -16439,7 +16511,7 @@ tailwind.config = {
       } else if (action === 'toggle-report-sound') {
         state.reportSoundOn = !state.reportSoundOn;
         renderApp();
-        showToast(state.reportSoundOn ? '报告音效已开启（占位）' : '报告音效已静音（占位）');
+        showToast(state.reportSoundOn ? '已开启背景音效' : '已静音');
       } else if (action === 'set-period') {
         state.timePeriod = btn.dataset.val;
         renderApp();
@@ -17107,12 +17179,12 @@ tailwind.config = {
         state.composeDraft.visibility = state.composeDraft.visibility === '公开可见' ? '仅自己可见' : '公开可见';
         renderApp();
       } else if (action === 'save-post-draft') {
-        const title = (state.composeDraft.title || '').trim() || '未命名动态草稿占位';
+        const title = (state.composeDraft.title || '').trim() || '未命名动态草稿';
         state.draftItems.unshift({ id: 'd_' + Date.now(), title, time: '刚刚', ratio: '3:4' });
         showToast('已存入「我的草稿」');
         navigate('community', { pushHistory: false });
       } else if (action === 'publish-post') {
-        const title = (state.composeDraft.title || '').trim() || '新发布动态占位 · 刚刚记录';
+        const title = (state.composeDraft.title || '').trim() || '今日时迹 · 刚刚记录';
         const newId = 'p_' + Date.now();
         state.communityItems.unshift({
           id: newId,
@@ -17173,7 +17245,7 @@ tailwind.config = {
               price: ev.price + '.00',
               status: '待付款',
               time: '刚刚下单',
-              address: (state.profileInfo.cityTag || '重庆') + ' · 默认收货地址占位'
+              address: (state.profileInfo.cityTag || '重庆') + ' · 默认收货地址'
             });
             renderApp();
             showToast(`已生成付费订单，可点击右上角「订单」支付`);
@@ -17190,7 +17262,7 @@ tailwind.config = {
         if (ord) {
           ord.status = '待发货';
           renderApp();
-          showToast(`模拟支付成功（${ord.price}），订单已转为待发货`);
+          showToast(`支付成功（${ord.price}），订单已转为待发货`);
         }
       } else if (action === 'cancel-order') {
         state.eventOrders = state.eventOrders.filter(o => o.id !== btn.dataset.id);
